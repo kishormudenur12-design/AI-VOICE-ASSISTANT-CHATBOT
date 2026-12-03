@@ -1,0 +1,50 @@
+# AI Voice Assistant Chatbot Using ESP32
+
+**Your Voice, Your AI – Smart Assistance, Anytime!**
+
+## About the Project
+An AI-powered voice assistant chatbot using ESP32, Python, speech recognition, and Google's Gemini AI API. It accepts voice input, processes user queries, and provides intelligent responses through audio output.
+
+## Features
+- Voice input using an I2S microphone
+- Speech recognition using Vosk
+- AI-powered responses using Gemini
+- Text-to-speech using pyttsx3
+- Audio output through a speaker
+- OLED display support
+- Wi-Fi connectivity
+
+## Technologies Used
+- ESP32 DevKit
+- Python
+- Arduino IDE
+- Flask
+- Google Gemini API
+- Vosk
+- pyttsx3
+- INMP441 Microphone
+- MAX98357A Audio Amplifier
+- OLED Display
+
+## Project Structure
+- `ESP32/` – ESP32 firmware
+- `Python/` – Python application
+- `docs/` – Project documentation
+
+## Setup
+1. Install Python and the required dependencies.
+2. Download the Vosk speech recognition model.
+3. Configure your Gemini API key in a local `.env` file.
+4. Connect the ESP32 hardware.
+5. Run the Python application.
+
+**Security:** Never upload your `.env` file or API key to GitHub.
+
+## Future Improvements
+- Multilingual voice support
+- More intelligent conversations
+- Improved response speed
+- Additional IoT integrations
+
+## Developed By
+Kishor Mudenur and Team
